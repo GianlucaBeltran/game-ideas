@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Edit(/ideas/**)",
+      "Bash(git status *)",
+      "Bash(git fetch origin)",
+      "Bash(git pull --ff-only)",
+      "Bash(git switch main)",
+      "Bash(git switch -c *)",
+      "Bash(git add ideas/*)",
+      "Bash(git commit -m *)",
+      "Bash(gh auth status)",
+      "Bash(gh repo view *)",
+      "Bash(gh pr list *)",
+      "Bash(gh pr view *)"
+    ],
+    "deny": [
+      "Bash(git push --force *)",
+      "Bash(git push -f *)",
+      "Bash(git reset --hard *)",
+      "Bash(git clean *)"
+    ]
+  }
+}
